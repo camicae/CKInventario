@@ -4,7 +4,7 @@ import ListarPecas from "./listaPecas";
 import { Container, Row, Col } from "react-bootstrap";
 
 const Index = () => {
-  document.title = "CKInventário";
+  document.title = "CKInventario";
   const [searchParams, setSearchParams] = useSearchParams();
 
   return (
